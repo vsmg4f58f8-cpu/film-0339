@@ -149,12 +149,6 @@ function finale(scene, audio) {
   const dedication = `<section class="voice-dedication">
     <h3 id="voice-title">Для тебя, моим голосом</h3>
     <button id="voice-play" class="voice-play" type="button" aria-describedby="voice-status"${hasVoice ? '' : ' disabled'}>
-      <span class="gramophone" aria-hidden="true">
-        <span class="gramophone-horn"></span>
-        <span class="gramophone-arm"></span>
-        <span class="gramophone-base"></span>
-        <span class="gramophone-record"></span>
-      </span>
       <span id="voice-label" class="voice-label">Послушать послание</span>
     </button>
     <span id="voice-status" class="voice-status" role="status">${hasVoice ? '' : 'Запись появится здесь чуть позже'}</span>
