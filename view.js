@@ -138,7 +138,7 @@ function focus(scene) {
 
 function thanks(scene) {
   return [
-    shot(`<div class="composition memory-split thanks-layout"><div class="story">${title(scene)}${lines(scene.description)}</div></div>`, { photo:'eye', look:'eye-shot' }),
+    shot(`<div class="composition memory-split thanks-layout"><div class="story">${title(scene)}${lines(scene.description, 'Я случайно скинул тебе эту фотку на днях. Сорян за спойлер 🤍')}</div></div>`, { photo:'eye', look:'eye-shot' }),
     shot(`<div class="composition center archive-memory"><div>${eyebrow(scene.archive.date)}${dialogue(scene.archive.messages)}</div></div>`, { look:'golden', cut:'dissolve' }),
     shot(`<div class="composition center gratitude"><div class="story">${lines(scene.after)}</div></div>`, { photo:'embankment', look:'finale-landscape', cut:'match' })
   ];
